@@ -1,0 +1,15 @@
+.text-jus {
+  text-align: justify;
+}
+
+.text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  direction: rtl;
+}
+
+.text-indent {
+  text-indent: 2em;
+}
+
